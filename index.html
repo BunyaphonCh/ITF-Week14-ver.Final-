@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITF 2025</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <p>68070093</p>
+        <h2>ITF Website</h2>
+        <p>Week 14</p>
+    </nav>
+    <div class="header">
+        <img src="my-face.png" width="96" alt="Cool" />
+        <div class="header-text">
+            <h1>ITF Simple Bank</h1>
+            <p>Welcome to my first HTML + CSS + Js website !</p>
+        </div>
+    </div>
+    <textarea id="logArea" class="log-area" rows="4" readonly></textarea>
+    <div class="main-content">
+        <div class="column">
+            <h2>Account Overview</h2>
+
+            <div class="info-section">
+                <img src="user.png" width="65" alt="user">
+                <div class="text-content">
+                    <h3>Account Information</h3>
+                    <p>Name: Bunyaphon Chaimongkolsup</p>
+                    <p>Type: Savings Account</p>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <img src="briefcase.png" width="65" alt="briefcase">
+                <div class="text-content">
+                    <h3>Balance Information</h3>
+                    <div class="form-row">
+                        <label>Current account balance:</label>
+                        <input type="number" id="accountBalanceDisplay" value="1000">
+                    </div>
+                    <div class="form-row">
+                        <label>Current cash balance:</label>
+                        <input type="number" id="cashBalanceDisplay" value="1000">
+                    </div>
+                    <button id="changeBtn" onclick="setInitialBalance()">Change</button>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <img src="toolbox.png" width="65" alt="toolbox">
+                <div class="text-content">
+                    <h3>Bank Operation</h3>
+                    <div class="form-row">
+                        <select id="operationType">
+                            <option value="deposit">Deposit</option>
+                            <option value="withdraw">Withdraw</option>
+                        </select>
+                        <input type="number" id="operationAmount" value="1">
+                        <button id="proceedBtn">Proceed</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="column">
+            <h2>Financial Tools</h2>
+            
+            <div class="info-section">
+                <img src="coins.png" width="65" alt="coins">
+                <div class="text-content">
+                    <h3>Currency Converter</h3>
+                    <div class="form-row">
+                        <label>Input balance:</label>
+                        <input type="number" id="convertInput" value="0">
+                    </div>
+                    <div class="form-row">
+                        <label>Output balance:</label>
+                        <input type="number" id="convertOutput" value="0" readonly>
+                    </div>
+                    <div class="form-row">
+                        <label>Input currenccy:</label>
+                        <div>
+                            <select id="currencySelect">
+                                <option>USD</option>
+                                <option>THB</option>
+                            </select>
+                            <button id="convertBtn">Convert</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
